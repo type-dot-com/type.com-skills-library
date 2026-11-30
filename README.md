@@ -23,7 +23,7 @@ Some skills require connected services, credentials, or local tools. Read each s
 
 `catalog.json` records original listing metadata, author credits, requirements, and file hashes. Each listing’s `installSkills` array gives the complete, deduplicated set of directories to copy from `skills/`, including transitive dependencies.
 
-Skillsets group existing skills; their guides are not installable skills. Their original `SKILL.md` is preserved byte-for-byte as `skillsets/<slug>/GUIDE.md`. All other source paths and contents are preserved.
+Skillsets group existing skills; their guides are not installable skills. Their original `SKILL.md` is preserved byte-for-byte as `skillsets/<slug>/GUIDE.md`. The initial snapshot preserved all other source paths and contents. The checksums in the catalog describe the files in this repository, including later corrections.
 
 ## Skillsets
 

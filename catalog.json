@@ -1174,8 +1174,8 @@
         {
           "sourcePath": "bun.lock",
           "path": "skills/bigcommerce-qbo-order-sync/bun.lock",
-          "sha256": "c51f463e90c083a3497d6abf2bb5b1d2e33d151e6d22e10111ceff73b8cfb28f",
-          "sizeBytes": 9736
+          "sha256": "70dfb7cec398c44c4ebdaa3fa89295ee976145aeece74d3a424fec89b63fe8db",
+          "sizeBytes": 9775
         },
         {
           "sourcePath": "config.ts",
@@ -1210,8 +1210,8 @@
         {
           "sourcePath": "package.json",
           "path": "skills/bigcommerce-qbo-order-sync/package.json",
-          "sha256": "3d274392461abf01ca1f570bf74bc7542e37717ed3a3080f157e559ab0b4e9b5",
-          "sizeBytes": 793
+          "sha256": "74bf9dc303f89fb5f182aaec0fa74a308370b5f3f042d0197e719b92751ca6f9",
+          "sizeBytes": 834
         },
         {
           "sourcePath": "preview.ts",
